@@ -1,5 +1,1 @@
-2026/10/06-15:19:51.743 cef8 Log #3: 8 ops saved to Table #4 OK
-2026/10/06-15:19:51.761 cef8 Archiving C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\Site Characteristics Database/000003.log: OK
-2026/10/06-15:19:51.761 cef8 Table #4: 8 entries OK
-2026/10/06-15:19:51.763 cef8 Archiving C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001: OK
-2026/10/06-15:19:51.771 cef8 **** Repaired leveldb C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\Site Characteristics Database; recovered 1 files; 267 bytes. Some data may have been lost. ****
+2026/10/06-15:19:51.774 cef8 Reusing MANIFEST C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001
