@@ -1,5 +1,22 @@
-[18388:39528:1008/125309.867:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[18388:25140:1008/125309.949:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[18388:39528:1008/125309.965:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[13052:17876:1008/125318.250:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-11B4D823739090204AFE26D3123D32F2 will be ignored
-[18388:39528:1008/133834.823:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[19632:18100:1012/115705.653:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[19632:11200:1012/115705.893:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[19632:18100:1012/115706.057:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[19632:18100:1012/115712.936:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18652:32988:1012/115715.259:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-D14ACFA870273144E504B71339032DC1 will be ignored
+[19632:18100:1012/115717.851:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115727.887:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115758.129:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115803.131:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115808.131:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115818.133:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115838.137:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115918.146:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115923.147:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115928.146:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115943.155:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/115948.155:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/120003.155:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/120008.155:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/120013.155:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/120053.285:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[19632:18100:1012/142952.439:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
