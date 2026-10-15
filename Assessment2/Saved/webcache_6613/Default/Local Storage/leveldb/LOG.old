@@ -1,3 +1,5 @@
-2026/10/12-15:39:56.824 5168 Reusing MANIFEST C:\Users\camer\OneDrive\Documents\Unreal Projects\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/10/12-15:39:56.831 5168 Recovering log #3
-2026/10/12-15:39:56.836 5168 Reusing old log C:\Users\camer\OneDrive\Documents\Unreal Projects\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/10/14-11:56:35.488 3e80 Reusing MANIFEST C:\Users\camer\OneDrive\Documents\Unreal Projects\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/14-11:56:35.495 3e80 Recovering log #3
+2026/10/14-11:56:35.495 3e80 Level-0 table #3: started
+2026/10/14-11:56:35.501 3e80 Level-0 table #3: 59778 bytes OK
+2026/10/14-11:56:35.506 3e80 Delete type=0 #3
