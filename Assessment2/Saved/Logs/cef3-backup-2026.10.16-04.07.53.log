@@ -1,0 +1,20 @@
+[36292:15920:1016/144258.679:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[36292:30076:1016/144258.791:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[36292:15920:1016/144258.827:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[37024:32808:1016/144310.166:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-8E347BEBB9D4F0DA5255F748CBC924CC will be ignored
+[36292:15920:1016/144339.207:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144344.915:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144349.984:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144355.255:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144400.457:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144405.655:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144410.853:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144509.606:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144514.612:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144519.820:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144525.148:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144812.859:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144818.065:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144823.260:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/144844.064:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36292:15920:1016/150753.532:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
