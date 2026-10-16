@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 [32048:31568:1006/165458.468:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
 [32048:31568:1006/165458.591:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
 [32048:38504:1006/165458.725:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
@@ -13851,3 +13852,23 @@ Histogram: Windows.ProcessorVirtualizationFirmwareEnabled recorded 1 samples, me
 1  ... 
 
 
+=======
+[42176:42180:1016/201933.097:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[42176:42180:1016/201933.141:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
+[42176:14120:1016/201933.191:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[42176:42180:1016/201933.230:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[42176:14120:1016/201936.571:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[42176:14120:1016/201936.574:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[42176:14120:1016/201936.576:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[42176:14120:1016/201936.578:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\AAAAAAAAAAAAAAAAAAAA\Documents\aa-TORRENS\GDP204\Github\GDP_204_Assessment_2\Assessment2\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[42176:32892:1016/201936.971:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[42176:32892:1016/201936.972:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[36660:42728:1016/201937.275:WARNING:backend_impl.cc(1543)] Messed up entry found.
+[36660:42728:1016/201937.275:ERROR:backend_impl.cc(989)] Critical error found -8
+[36660:42728:1016/201937.546:WARNING:storage_block-inl.h(138)] Failed data load.
+[36660:42728:1016/201937.546:WARNING:storage_block-inl.h(138)] Failed data load.
+[36660:42728:1016/201937.547:ERROR:entry_impl.cc(955)] Failed to save user data
+[42176:42180:1016/201938.613:ERROR:device_event_log_impl.cc(196)] [20:19:38.285] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[9624:13668:1016/201939.950:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-E63CF2A3B0821E2E189B62B1A2FAB4A2 will be ignored
+[42176:42180:1016/204447.254:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+>>>>>>> Stashed changes
