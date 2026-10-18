@@ -72,3 +72,9 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Unreal Engine temporary files inside Assessment2
+/Assessment2/Saved/
+/Assessment2/Intermediate/
+/Assessment2/DerivedDataCache/
+/Assessment2/Binaries/
